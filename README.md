@@ -16,6 +16,20 @@ databases, and machine learning.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
+## Client Projects
+
+### [Tenisci](https://www.tenisci.net/)
+A tennis platform connecting players through tournaments,
+rankings, match history, and player matchmaking.
+
+### [Milli Dükkan](https://millidukkan.com/)
+An e-commerce website developed for a client, offering
+an online storefront for browsing and purchasing products.
+
+### [Çanakkale Müzesi](https://canakkalemuzesi.org/)
+A corporate website developed for an event services provider,
+presenting its services and strengthening its online presence.
+
 ## Featured Projects
 
 ### [Credit Risk Prediction](https://github.com/erenbaygun/credit-risk-prediction)
